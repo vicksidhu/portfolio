@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vick Sidhu | My Portfolio</title>
+    <link rel="stylesheet" href="PersonalWebsiteStyle.css">
+</head>
+
+<body>
+    <!-- Header / Nav Bar -->
+    <header>
+        <h1>Vick Sidhu | My Portfolio</h1>
+        <nav id="navbar">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#AboutMe">About Me</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#Skills">Skills</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="themeToggle">Toggle Theme</button>
+    </header>
+    <!-- About Me -->
+    <h2>About Me</h2>
+    <div class="card">
+        <section id="AboutMe">
+            <p><em>I am an AI Software Development student developing skills in software development, AI application
+                    development, and problem-solving with a focus on building practical, user-focused solutions that
+                    improve workflows and user experiences. Through hands-on projects and continuous learning, I am
+                    building a strong foundation in programming, web development, and emerging AI technologies while
+                    strengthening my ability to design efficient and scalable systems. My background in operations
+                    leadership, logistics, and workplace safety has strengthened my communication, organization, and
+                    problem-solving abilities in fast-paced environments, and I aim to combine this real-world
+                    experience with my technical skills to create accessible and impactful software solutions for
+                    businesses, teams, and end users.</em></p>
+        </section>
+        <section id="VickPhoto">
+            <img src="Image/Photo1.jpeg" alt="Photo of Vick" width="200">
+        </section>
+    </div>
+    <!-- Projects -->
+    <section id="Projects">
+        <h2>Projects</h2>
+        <section class="projectblocks card">
+            <h3>Project 1: Personal Website</h3>
+            <button onclick="toggleProjectDetails('project1', this)">See Details</button>
+            <p id="project1" class="details hidden"><em>As I transitioned from operations leadership into software
+                    development, I wanted to establish a professional online presence that would showcase my experience,
+                    technical skills, and career goals. My objective was to create a responsive portfolio website that
+                    effectively communicated my professional story while providing an engaging user experience. Using
+                    HTML, CSS, and JavaScript, I designed and developed the website from the ground up, focusing on
+                    clean layouts, intuitive navigation, and responsive design across desktop and mobile devices.
+                    Through planning, testing, and refining the user interface, I strengthened my front-end development,
+                    debugging, and problem-solving skills. The completed website now serves as a professional portfolio
+                    that highlights my projects and accomplishments while demonstrating my ability to combine real-world
+                    leadership experience with technical skills to create practical, user-focused solutions.</em></p>
+        </section>
+        <section class="projectblocks card">
+            <h3>Project 2: Weather Forecasting App (Coming Soon!)</h3>
+            <button onclick="toggleProjectDetails('project2', this)">See Details</button>
+            <p id="project2" class="details hidden"><em>As part of my continued development as a software developer, I
+                    want to create a project that will challenge me to work with real-time data and external services.
+                    My goal is to build a weather forecasting application that allows users to quickly access current
+                    weather conditions and forecasts while providing a clean and user-friendly experience. Through this
+                    project, I aim to strengthen my JavaScript skills, gain experience integrating APIs, and further
+                    develop my ability to create practical applications that solve everyday problems. Stay tuned for
+                    future additions!</em></p>
+        </section>
+    </section>
+    <!-- Skills -->
+    <section id="Skills">
+        <h2>Skills</h2>
+        <button onclick="renderSkills('all')">All</button>
+        <button onclick="renderSkills('Hard Skills')">Hard Skills</button>
+        <button onclick="renderSkills('Soft Skills')">Soft Skills</button>
+        <div class="skillsblock card">
+            <div class="hardskills">
+                <h3>Hard Skills</h3>
+                <ul>
+                    <!-- <li>HTML</li> -->
+                    <!-- <li>CSS</li> -->
+                    <!-- <li>GitHub</li> -->
+                    <!-- <li>Bootstrap</li> -->
+                </ul>
+            </div>
+            <div class="softskills">
+                <h3>Soft Skills</h3>
+                <ul>
+                    <!-- <li>Leadership</li> -->
+                    <!-- <li>Communication</li> -->
+                    <!-- <li>Time Management</li> -->
+                    <!-- <li>Problem Solving</li> -->
+                    <!-- <li>Adaptability</li> -->
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- Contact -->
+    <section id="Contact">
+        <h2>Contact</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Method</th>
+                    <th>Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Email</td>
+                    <td><a href="mailto:vick.sidhu@hotmail.com">vick.sidhu@hotmail.com</a></td>
+                </tr>
+                <tr>
+                    <td>GitHub</td>
+                    <td><a href="https://github.com/vicksidhu" target="_blank">github.com/vicksidhu</a></td>
+                </tr>
+            </tbody>
+        </table>
+        <form id="contactForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+    <footer>
+        <p>
+            &copy; 2026 Vick Sidhu
+        </p>
+    </footer>
+    <script src="personalWebsite.js"></script>
+</body>
+
+</html>
